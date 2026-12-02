@@ -1,6 +1,6 @@
-# CHI Data Weather Pipeline
+# Weather ETL Pipeline
 
-The **CHI Data Weather Pipeline** is an end-to-end Extract → Transform → Load → Analytics (ETL+A) workflow that ingests historical weather observations from the [Open-Meteo Archive API](https://open-meteo.com/), stores raw and processed artefacts locally, populates a relational database, and generates analytical reports that highlight trends and environmental relationships.
+The **Weather ETL Pipeline** is an end-to-end Extract → Transform → Load → Analytics (ETL+A) workflow that ingests historical weather observations from the [Open-Meteo Archive API](https://open-meteo.com/), stores raw and processed artefacts locally, populates a relational database, and generates analytical reports that highlight trends and environmental relationships.
 
 This document provides an in-depth guide to the project, including architecture, dependencies, configuration, running instructions, and details about each output.
 
@@ -57,7 +57,7 @@ All data is saved locally; the project does not upload or share these datasets e
 ## Project Layout
 
 ```
-CHI_Data/
+weather-etl-pipeline/
 ├─ README.md
 ├─ Makefile
 ├─ pyproject.toml
@@ -252,7 +252,7 @@ Environment variables can be placed in `.env`. The Makefile automatically source
 1. **Clone the repository**:
    ```bash
    git clone <repo-url>
-   cd CHI_Data
+   cd weather-etl-pipeline
    ```
 
 2. **Install dependencies** (using Poetry for illustration):
